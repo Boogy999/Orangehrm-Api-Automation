@@ -1,0 +1,9 @@
+{
+  "add": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "email": "john.doe.bonus@example.com",
+    "contactNumber": "1234567890",
+    "consentToKeepData": true
+  }
+}
